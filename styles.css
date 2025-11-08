@@ -104,3 +104,7 @@ button:hover {
 .gallery img.active {
     display: block;
 }
+.h1
+{
+    font-weight: bolder;
+}
